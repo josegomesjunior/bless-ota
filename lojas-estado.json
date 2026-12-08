@@ -1,7 +1,8 @@
 {
-  "geradoEm": "2026-12-08T23:02:53.396Z",
+  "geradoEm": "2026-12-08T23:17:17.691Z",
   "tag": "native-v7.6.4",
   "sha": "ee1b6e72c8cacff2dba42a3792d548bafd870b1c",
+  "enviadaEm": "2026-12-08T22:45:29.745Z",
   "xcodeCloud": {
     "iniciado": true,
     "numero": 40,
