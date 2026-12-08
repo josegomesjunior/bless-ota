@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T23:37:54.631Z",
+  "geradoEm": "2026-12-08T23:44:00.350Z",
   "tag": "native-v7.6.5",
   "sha": "9135fad20a19a6d9b314aff4bc5d3f44e7158a3a",
   "enviadaEm": "2026-12-08T22:45:29.745Z",
@@ -32,7 +32,7 @@
     "paradas": []
   },
   "play": {
-    "noAr": "7.6.4 (build 189)",
+    "noAr": "7.6.5 (build 190)",
     "pendente": null
   }
 }
