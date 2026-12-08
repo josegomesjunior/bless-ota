@@ -1,0 +1,36 @@
+{
+  "geradoEm": "2026-12-08T23:02:53.396Z",
+  "tag": "native-v7.6.4",
+  "sha": "ee1b6e72c8cacff2dba42a3792d548bafd870b1c",
+  "xcodeCloud": {
+    "iniciado": true,
+    "numero": 40,
+    "progresso": "COMPLETE",
+    "resultado": "SUCCEEDED"
+  },
+  "appStore": {
+    "noAr": "7.6.3",
+    "emRevisao": {
+      "versao": "7.6.4",
+      "estado": "WAITING_FOR_REVIEW"
+    },
+    "versaoDaTag": {
+      "versao": "7.6.4",
+      "estado": "WAITING_FOR_REVIEW",
+      "enviada": true
+    }
+  },
+  "build": {
+    "pronto": true,
+    "numero": "40",
+    "enviadoEm": "2026-12-08T13:56:23-08:00"
+  },
+  "alertas": {
+    "prontoSemEnvioMaisDe1h": false,
+    "paradas": []
+  },
+  "play": {
+    "noAr": "7.6.4 (build 189)",
+    "pendente": null
+  }
+}
