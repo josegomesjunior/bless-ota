@@ -1,16 +1,16 @@
 {
-  "geradoEm": "2026-12-08T23:49:09.926Z",
+  "geradoEm": "2026-12-09T11:54:44.220Z",
   "tag": "native-v7.6.5",
   "sha": "9135fad20a19a6d9b314aff4bc5d3f44e7158a3a",
   "enviadaEm": "2026-12-08T23:48:55.748Z",
   "versaoNoAr": {
-    "fingerprint": "72ed9b88c28e25a36141cbdd83b6feeff7af3f62c3b9278d17fbdc5a4f49897e"
+    "fingerprint": "c630479fcf0d26788f5121d87e45353f5ec046a4f9a1044d760bdd5f0b9fb35a"
   },
   "xcodeCloud": {
     "iniciado": true,
     "numero": 41,
-    "progresso": "RUNNING",
-    "resultado": null
+    "progresso": "COMPLETE",
+    "resultado": "SUCCEEDED"
   },
   "appStore": {
     "noAr": "7.6.3",
