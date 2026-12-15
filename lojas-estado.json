@@ -1,10 +1,10 @@
 {
-  "geradoEm": "2026-12-14T03:57:53.061Z",
+  "geradoEm": "2026-12-15T10:16:53.699Z",
   "tag": "native-v7.6.6",
   "sha": "c2d6d67f988fc09554af30b15356ec1cf9a2244b",
   "enviadaEm": "2026-12-11T06:07:08.354Z",
   "versaoNoAr": {
-    "fingerprint": "777bccfa85e695042d35a5d44cc70178ec83edf0d9ae80a5cdc66b7bda79ea7a"
+    "fingerprint": "4bd71228aa73dfa0393f71c85cb58b8ff6274368b90e185e36d188bce0904227"
   },
   "xcodeCloud": {
     "iniciado": true,
@@ -31,6 +31,7 @@
   },
   "alertas": {
     "prontoSemEnvioMaisDe1h": false,
+    "paridadeCasca": [],
     "paradas": [
       "App Store: 7.6.6 em revisão há mais de 48 h."
     ]
@@ -38,5 +39,12 @@
   "play": {
     "noAr": "7.6.6 (build 191)",
     "pendente": null
+  },
+  "casca": {
+    "exigida": 25,
+    "loja": {
+      "ios": 25,
+      "android": 26
+    }
   }
 }
