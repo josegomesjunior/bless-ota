@@ -1,34 +1,9 @@
 {
-  "geradoEm": "2026-12-16T06:05:12.329Z",
+  "geradoEm": "2026-12-16T21:22:17.076Z",
   "tag": "native-v7.6.6",
   "sha": "c2d6d67f988fc09554af30b15356ec1cf9a2244b",
   "versaoNoAr": {
-    "fingerprint": "4bd71228aa73dfa0393f71c85cb58b8ff6274368b90e185e36d188bce0904227"
-  },
-  "xcodeCloud": {
-    "iniciado": true,
-    "numero": 42,
-    "progresso": "COMPLETE",
-    "resultado": "SUCCEEDED"
-  },
-  "appStore": {
-    "noAr": "7.6.6",
-    "emRevisao": null,
-    "versaoDaTag": {
-      "versao": "7.6.6",
-      "estado": "READY_FOR_SALE",
-      "enviada": true
-    }
-  },
-  "build": {
-    "pronto": true,
-    "numero": "42",
-    "enviadoEm": "2026-12-10T10:14:24-08:00"
-  },
-  "alertas": {
-    "prontoSemEnvioMaisDe1h": false,
-    "paridadeCasca": [],
-    "paradas": []
+    "fingerprint": "26b1bc27b6957aab004f85f03606ffba5f0b1a9cd551395d531a9ace3d6c84a1"
   },
   "play": {
     "noAr": "7.6.6 (build 191)",
@@ -37,8 +12,13 @@
   "casca": {
     "exigida": 25,
     "loja": {
-      "ios": 25,
+      "ios": 26,
       "android": 26
     }
-  }
+  },
+  "alertas": {
+    "paridadeCasca": [],
+    "paradas": []
+  },
+  "appleErro": "GET /ciWorkflows/064B85DF-53DE-4F50-802E-9389B4C33868/buildRuns: HTTP 401 {\n\t\"errors\": [{\n\t\t\"status\": \"401\",\n\t\t\"code\": \"NOT_AUTHORIZED\",\n\t\t\"title\": \"Authentication credentials are missing or invalid.\""
 }
