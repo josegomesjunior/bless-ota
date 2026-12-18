@@ -1,9 +1,9 @@
 {
-  "geradoEm": "2026-12-18T05:50:10.680Z",
+  "geradoEm": "2026-12-18T17:50:54.501Z",
   "tag": "native-v7.6.6",
   "sha": "c2d6d67f988fc09554af30b15356ec1cf9a2244b",
   "versaoNoAr": {
-    "fingerprint": "26b1bc27b6957aab004f85f03606ffba5f0b1a9cd551395d531a9ace3d6c84a1"
+    "fingerprint": "8caacca97a9e97a14e82ece45bb1b1dc200fb6d7772c0aaf1663d9a4d6ca6ca2"
   },
   "xcodeCloud": {
     "iniciado": true,
