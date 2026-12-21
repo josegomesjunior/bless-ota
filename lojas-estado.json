@@ -1,29 +1,27 @@
 {
-  "geradoEm": "2026-12-21T06:10:15.218Z",
-  "tag": "native-v7.6.6",
-  "sha": "c2d6d67f988fc09554af30b15356ec1cf9a2244b",
+  "geradoEm": "2026-12-21T17:44:29.019Z",
+  "tag": "native-v7.6.7",
+  "sha": "dd63796ada4a0531901a02b5ced984c2858487dc",
   "versaoNoAr": {
     "fingerprint": "8caacca97a9e97a14e82ece45bb1b1dc200fb6d7772c0aaf1663d9a4d6ca6ca2"
   },
   "xcodeCloud": {
     "iniciado": true,
-    "numero": 42,
-    "progresso": "COMPLETE",
-    "resultado": "SUCCEEDED"
+    "numero": 43,
+    "progresso": "RUNNING",
+    "resultado": null
   },
   "appStore": {
     "noAr": "7.6.6",
     "emRevisao": null,
     "versaoDaTag": {
-      "versao": "7.6.6",
-      "estado": "READY_FOR_SALE",
-      "enviada": true
+      "versao": "7.6.7",
+      "estado": "PREPARE_FOR_SUBMISSION",
+      "enviada": false
     }
   },
   "build": {
-    "pronto": true,
-    "numero": "42",
-    "enviadoEm": "2026-12-10T10:14:24-08:00"
+    "pronto": false
   },
   "alertas": {
     "prontoSemEnvioMaisDe1h": false,
