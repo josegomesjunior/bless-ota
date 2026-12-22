@@ -1,8 +1,7 @@
 {
-  "geradoEm": "2026-12-21T21:16:01.230Z",
+  "geradoEm": "2026-12-22T06:58:52.357Z",
   "tag": "native-v7.6.7",
   "sha": "dd63796ada4a0531901a02b5ced984c2858487dc",
-  "enviadaEm": "2026-12-21T17:56:56.925Z",
   "versaoNoAr": {
     "fingerprint": "8caacca97a9e97a14e82ece45bb1b1dc200fb6d7772c0aaf1663d9a4d6ca6ca2"
   },
@@ -13,14 +12,11 @@
     "resultado": "SUCCEEDED"
   },
   "appStore": {
-    "noAr": "7.6.6",
-    "emRevisao": {
-      "versao": "7.6.7",
-      "estado": "WAITING_FOR_REVIEW"
-    },
+    "noAr": "7.6.7",
+    "emRevisao": null,
     "versaoDaTag": {
       "versao": "7.6.7",
-      "estado": "WAITING_FOR_REVIEW",
+      "estado": "READY_FOR_SALE",
       "enviada": true
     }
   },
